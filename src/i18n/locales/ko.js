@@ -34,7 +34,7 @@ const ko = {
     values: {
       name: "Obsidian",
       location: "대만 신주현",
-      interests: "여행, 게임, 애니메이션, 노래 부르기, 음악 감상, 테니스, 배드민턴, 프로그래밍",
+      interests: "여행, 게임, 애니메이션, 노래 부르기, 음악 감상, 테니스, 프로그래밍",
       languageLearning: "중국어: 능숙✅\n영어: 중급🔼\n일본어: 공부 중📖🔰"
     }
   },
